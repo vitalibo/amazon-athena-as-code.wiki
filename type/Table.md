@@ -260,6 +260,14 @@ Provide one or more custom properties allowed by the SerDe
 
 #### Ref
 
-When the logical ID of this resource is provided to the Ref intrinsic function, Ref returns the Amazon Athena Table name.
+When the logical ID of this resource is provided to the Ref intrinsic function, Ref returns the unique ID of the table.
 
 For more information about using the Ref function, see [Ref](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-ref.html).
+
+#### Fn::GetAtt
+
+Fn::GetAtt returns a value for a specified attribute of this type. The following are the available attributes and sample return values.
+
+- **Name** - The Amazon Athena external Table name.
+
+For more information about using Fn::GetAtt, see [Fn::GetAtt](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-getatt.html).
