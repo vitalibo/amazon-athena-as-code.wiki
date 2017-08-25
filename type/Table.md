@@ -145,7 +145,7 @@ Creates a partitioned table with one or more partition columns.
 Specifies the row format of the table and its underlying source data.
 
 **Required**: No <br>
-**Type**: [Objects](#row-format) <br>
+**Type**: [Object](#row-format) <br>
 **Update requires**: No Interruption
 
 #### StoredAs

@@ -1,0 +1,1 @@
+Copyright &#169; 2017 <a href="mailto:boyarsky.vitaliy@live.com">Boyarsky Vitaliy</a>. All rights reserved.
